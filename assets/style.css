@@ -74,3 +74,36 @@ section{padding:78px 0}
 
 /* Event gallery and FAQ controls */
 .event-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}.event-photo-placeholder{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#f7f7f7}.event-photo-placeholder img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.faq-controls{display:flex;gap:10px;margin:18px 0}.news-card:first-child{grid-column:1/-1}@media(max-width:640px){.event-photo-grid{grid-template-columns:1fr}.news-card:first-child{grid-column:auto}}
+
+
+/* Preserve the complete original event photographs */
+.event-photo-placeholder {
+    overflow: visible;
+    height: auto;
+    background: #f7f7f7;
+}
+
+.event-photo-placeholder img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 8px;
+}
+
+/* Keep the event gallery responsive */
+.event-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+    margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+    .event-photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
